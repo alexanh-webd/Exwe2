@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 2</title>
+    <script src = "ex2re2.js" defer></script>
+</head>
+<body>
+    <table id = "user-table">
+        <thead>
+            <tr>
+                <th>Username</th>
+                <th style = "text-align: left;">Email</th>
+                <th>Admin</th>
+                <th>Image</th>
+            </tr>
+        </thead>
+        <tbody id = "rowData">
+            <tr>
+                <td>Webmaster</td>
+                <td>example@email.com</td>
+                <td>X</td>
+            </tr>
+            <tr>
+                <td>User123</td>
+                <td>example@email.com</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td>AnotherUser222</td>
+                <td>example@email.com</td>
+                <td>-</td>
+            </tr>
+        </tbody>
+    </table>
+    <form id  = "info-data">
+        <fieldset>
+            <legend>Information</legend>
+            <input id = "username" placeholder="Enter username" type = "text">
+            <input id = "email" placeholder="Enter email" type = "text">
+            <input id = "isAdmin" type = "checkbox">
+            <input id = "profileImage" type="file" accept="Image/*">
+            <button id = "submitBtn">Submit data</button>
+        </fieldset>
+    </form>
+
+    <br>
+    <button id = "emptyTableBtn">Empty tabel</button>
+
+
+</body>
+</html>
